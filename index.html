@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head> 
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title> Repaso HTML </title>
+         <link rel ="stylesheet" href="style.css">
+    </head>
+ <body>
+     <header>
+          <h1>Repaso Hojas de Estilo de Cascada </h1>
+          <p>En esta clase utilizaremos CSS y repasaremos la estructura y semnatica</p>
+     </header>
+     <nav>
+          <a href="">Formatos</a>
+          <a href="">Imagenes</a>
+          <a href="">Tablas</a>
+          <a href="">Listas</a>
+          <a href="">Estructura CSS</a>
+          <a href="">Formularios</a>
+     </nav>
+     <main>
+          <section id="imagenes">
+               <h2>1. Formatos de Texto</h2>
+               <p>Este texto esta en <b>negrita</b></p>
+               <p>Este texto esta en <i>cursiva</i></p>
+               <p>Este texto esta <u>subrayado</u></p>
+               <p>Formula H<sub>2</sub>O</p>
+               <p>Potencia 10<sup>2</sup>=100</p>
+               <p>Este texto esta <mark>resaltado</mark></p>
+               <p>Este texto esta <del>tachado</del></p>
+          </section>
+          <section id="tablas">
+               <h2>2. Imagenes</h2>
+               <img src="pibble_abejita.jpg" width="150">
+          </section>
+          <section id="tablas">
+               <h2>3. Tablas y Combinaciones</h2>
+               <table border="1">
+                    <tr>
+                         <th colspan="2">Informacion de Etiquetas</th>
+                    </tr>
+                    <tr>
+                         <td rowspan="2">Estructura</td>
+                         <td>header (cabecera)</td>
+                    </tr>
+                    <tr>
+                         <td>main (Principal)</td>
+                    </tr>
+                    <tr>
+                         <td>Diseño</td>
+                         <td>style (CSS)</td>
+                    </tr>
+               </table>
+          </section>
+          <section id="listas">
+               <h2>4. Listas Ordenadas y Tipo Bullet</h2>
+               <p>Listas (ul) - Unordered List</p>
+               <ul>
+                    <li>Manzana</li>
+                    <li>Pera</li>
+               </ul>
+               <p>Listas (ol) - Ordered List</p>
+               <ol>
+                    <li>Primero </li>
+                    <li>Segundo</li>
+               </ol>
+          </section>
+          <section id="css">
+               <h2>5. Seccion Bos Model</h2>
+               <div class="caja">
+                    <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corporis aperiam, vero esse placeat iste necessitatibus dolore illo sequi culpa. Tempore laudantium ducimus necessitatibus esse nesciunt, iure fugiat sequi sint.</p>
+               </div>
+               <style>
+                    .caja{
+                         background-color: rgb(208, 214, 214);
+                         width: 300px;
+                         border: 15px solid aqua;
+                         padding: 50px;
+                         margin: 20px;
+                    }
+               </style>
+          </section>
+          <section id="formulario">
+               <h2>6. Formulario</h2>
+               <form>
+                    <label>Nombre:</label>
+                    <input type="text" placeholder="Escribe aqui..."><br>
+                    <label>Correo:</label>
+                    <input type="email"><br>
+                    <label>Contraseña:</label>
+                    <input type="password"><br>
+                    <label>Fecha:</label>
+                    <input type="date"><br>
+                    <label>Pais</label><br>
+                    <select>
+                         <option>Bolivia</option>
+                         <option>Chile</option>
+                         <option>España</option>
+                         <option>Argentina</option>
+                    </select>
+                    <div class="opciones">
+                         <p><b>Elige tus gustos(Checkboox)</b></p>
+                         <input type="checkbox" id="musica"><label for="musica">Musica</label>
+                         <input type="checkbox" id="deporte"><label for="deporte">Deporte</label>
+                         <input type="checkbox" id="cine"><label for="cine">cine</label> 
+                    </div>
+                    <div class="opciones">
+                         <p><b>Cual es tu Navegador Favorito? (Radio Button)</b></p>
+                         <input type="radio" name="Navegador" id="chrome"><label for="chrome">Chrome</label><br>
+                         <input type="radio" name="Navegador" id="opera"><label for="opera">Opera</label><br>
+                         <input type="radio" name="Navegador" id="firefox"><label for="firefox">Firefox</label><br>
+                    </div>
+                    <br>
+                    <button type="button">Enviar Formulario</button>
+               </form>
+          </section>
+     </main>
+<footer>
+     <p>Repaso de Estructura CSS HTML</p>
+     <p>Nobre Completo: Valery Ariane Tejerina Cori</p>
+</footer>
+ </body>
+</html>
+
